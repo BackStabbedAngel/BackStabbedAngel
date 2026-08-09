@@ -2,7 +2,8 @@
 
 <p align="center">
 Bello ‼️ lowkey domt play as much but commisions are open on my tiktok! almost at 2k so peak
-
+<p align="center">
+Check Strawpage
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/91cae684-0a86-435e-8783-3e6ae4f8a57b" alt="Image 1" width="200" />

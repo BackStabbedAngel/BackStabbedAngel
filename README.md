@@ -1,7 +1,7 @@
 ![1000040317](https://github.com/user-attachments/assets/76044eea-d3c6-4805-8ac1-923411b95a81)
 
 <p align="center">
-Bello ‼️ lowkey domt play as much but commisions are open on my tiktok! almost at 2k so peak
+Bello ‼️ lowkey domt play as much but I love making new characters every now and then.
 <p align="center">
 Check Strawpage
 
@@ -29,7 +29,7 @@ Check Strawpage
 </p>
 
 <p align="center">
-  Please DNI If associated with person below in document. Honestly depends.
+
 
 <p align="center">
   

@@ -146,9 +146,6 @@ es/j-plush-1.png?v=1762242014" title="J Plush — click to open full image">
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=google-doc-open&label=Views&color=blue&style=flat" />
-</p>
   
 
  <p align="center">

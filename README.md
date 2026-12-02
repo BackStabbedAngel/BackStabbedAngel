@@ -139,12 +139,6 @@ es/j-plush-1.png?v=1762242014" title="J Plush — click to open full image">
   />
 </p>
 
-  
-<p align="center">
-  <a href="https://docs.google.com/document/d/11ICxHCZTshOs6kfWT95aJj7OdXvVjPnENAXW2WnEdGg/edit?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/Open%20Document-Click%20Here-blue?style=for-the-badge" />
-  </a>
-</p>
 
   
 

@@ -8,10 +8,8 @@
 
 ![1000040317](https://github.com/user-attachments/assets/76044eea-d3c6-4805-8ac1-923411b95a81)
 
-<p align="center">
-  ‼️Fun fact‼️ Mask in the image is a mask I made!!
   <p align="center">
-Hihi ‼️ lowkey domt play as much but I love making new characters every now and then.
+Hihi ‼️ lowkey domt play as much but I love making new characters and friends every now and then.
 <p align="center">
 Check Strawpage
 

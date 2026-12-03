@@ -1,4 +1,4 @@
-<p align="center"><img width="400" height="220" alt="1000064584" src="https://github.com/user-attachments/assets/9fe9a2eb-27e2-4269-a257-e54ed3e458dd" />
+
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
@@ -143,7 +143,7 @@ es/j-plush-1.png?v=1762242014" title="J Plush — click to open full image">
   />
 </p>
 
-
+<p align="center"><img width="400" height="220" alt="1000064584" src="https://github.com/user-attachments/assets/9fe9a2eb-27e2-4269-a257-e54ed3e458dd" />
   
 
  <p align="center">

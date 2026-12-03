@@ -1,6 +1,10 @@
 <p align="center"><img width="400" height="220" alt="1000064584" src="https://github.com/user-attachments/assets/9fe9a2eb-27e2-4269-a257-e54ed3e458dd" />
 
-
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=6cwj7badtywenv843x92x0bl6&cover_image=true&theme=compact&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false">
+  </a>
+</p>
 
 ![1000040317](https://github.com/user-attachments/assets/76044eea-d3c6-4805-8ac1-923411b95a81)
 
@@ -46,7 +50,7 @@ Check Strawpage
 
 <p align="center">
   
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=52&pause=1200&color=FFFF00&center=true&vCenter=true&width=900&height=110&lines=ART+BELOW" alt="Art Below Glitch Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=52&pause=1200&color=FFFF00&center=true&vCenter=true&width=900&height=110&lines=ART+BELOW" alt="Outdated Art Below Glitch Banner" />
 </p>
 <!-- New: two plush images side-by-side, centered and clickable -->
 <p align="center">

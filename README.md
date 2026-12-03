@@ -1,10 +1,9 @@
-
-
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=6cwj7badtywenv843x92x0bl6&cover_image=true&theme=compact&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=6cwj7badtywenv843x92x0bl6&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
   </a>
 </p>
+
 
 ![1000040317](https://github.com/user-attachments/assets/76044eea-d3c6-4805-8ac1-923411b95a81)
 
